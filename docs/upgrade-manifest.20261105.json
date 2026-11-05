@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
   "date": "2026-11-05",
-  "scope": "local visual-execution update; not pushed",
+  "scope": "visual-execution update; accompanies the 1.1 repository update",
   "base_commit": "7661ec7",
   "historical_source_manifest": "source-manifest.json",
   "preservation": [

@@ -6,7 +6,7 @@
 
 Easy for PPT helps an AI assistant plan, design, produce, revise and inspect presentations. It preserves the complete custom workflow previously named `ppt-design-collaboration`, with its reference documents, audit scripts and evaluation scenarios. Three custom companion skills are also included. This is the independent workflow snapshot taken before the proposed PPT Master integration.
 
-## Local 1.1 update
+## Version 1.1 update
 
 The complete planning and delivery workflow is preserved. Additions include an [execution guide](skills/easy-for-ppt/references/visual-design-execution.md), parameterized native helpers and a font-evidence tool. See the [change and validation record](docs/UPGRADE-20261105.md). The original ten-slide showcases remain intact; a [three-page native exercise](examples/visual-execution/visual-execution.pptx), [PDF](examples/visual-execution/visual-execution.pdf) and [preview](examples/visual-execution/preview.png) exercise the new resources. This is not a full comparative benchmark or proof of superiority over PPT Master.
 

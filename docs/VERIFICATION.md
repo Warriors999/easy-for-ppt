@@ -54,6 +54,6 @@ For visual verification, install a compatible LibreOffice and Poppler and make t
 
 **仍未验证：** 指定版本 PowerPoint/WPS 的打开编辑、保存重开；现场投影与放映；动画与跨平台字体替换。展示稿为静态样稿，不能当作动效能力证明。此次校验不代表所有场景与分支均经实测，也不把脚本通过等同于审美合格。
 
-## Local 1.1 update / 本机 1.1 更新
+## Version 1.1 update / 1.1 更新
 
 The 1.0 record above remains historical. Current additions, exercised resources and limitations are recorded in [UPGRADE-20261105.md](UPGRADE-20261105.md). 上述记录对应 1.0 历史发布，不能自动代表新增资源的验证状态。
