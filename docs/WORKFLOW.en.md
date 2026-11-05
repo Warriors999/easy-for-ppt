@@ -56,6 +56,18 @@ Generate raster imagery for backgrounds, materials, photos and complex illustrat
 
 The image-first route has an approval step only when the user chooses it. Existing authorization remains valid. Native edits and approved batch work do not acquire new visual approvals merely because a skill mentions them.
 
+
+## Visual execution additions (1.1)
+
+The nine-node sequence is unchanged. Within visual design, make four decisions concrete:
+
+1. Translate planning allocation into claim → evidence → visual treatment. Neutral planning blocks do not dictate final containers.
+2. Set font families/weights/sizes, semantic color roles, container geometry/padding and connectors. Probe the actual renderer, then inspect glyphs and PDF fonts from the real PPTX. Theme inventories are not resolved effective fonts.
+3. Test real content, dense pages and relationship diagrams before scaling a new system. A cover alone is insufficient. Existing native/batch authorization remains valid without added approval gates.
+4. Review hierarchy, explanatory graphics, density/detail and deck continuity separately from correctness. Uniform colors and no overflow do not establish finished design.
+
+The [execution guide](../skills/easy-for-ppt/references/visual-design-execution.md) provides relationship-driven composition methods. The [native helpers](../skills/easy-for-ppt/assets/native-components.cjs) implement steps, comparison, branches, a cycle and status lists using the project contract; they are not mandatory templates or a full engine. A [three-page native example](../examples/visual-execution/visual-execution.pptx) and [real render PDF](../examples/visual-execution/visual-execution.pdf) exercise these resources, rather than claiming a new comprehensive benchmark. Existing planning, research, reference, revision, native editing, motion handoff and approval rules are preserved.
+
 ## Revisions, templates and handoffs
 
 - Identify the user-designated current source; a newer screenshot and an older editable file are different evidence. Preserve unrelated pages, objects, masters, notes, media and animations as requested and supported.

@@ -6,6 +6,10 @@
 
 Easy for PPT 原名 `ppt-design-collaboration`，由 Warriors 的演示制作需求驱动，通过 AI 辅助编写和迭代。此次保留完整主技能、参考文档、检查脚本、场景评测输入，以及三个配套定制技能。这是讨论中的 PPT Master 融合之前的独立版本，未将 Master 的代码或资源混入。
 
+## 本次优化（本机 1.1）
+
+保留完整内容策划与交付流程，补入[视觉执行方法](skills/easy-for-ppt/references/visual-design-execution.md)、参数化原生组件与字体取证工具。详见[变更与验证记录](docs/UPGRADE-20261105.md)。旧十页展示继续保留；新增[三页原生验证样例](examples/visual-execution/visual-execution.pptx) / [PDF](examples/visual-execution/visual-execution.pdf) / [预览](examples/visual-execution/preview.png)。此样例不是完整比赛，也不证明普遍优于 PPT Master。
+
 ## 看实际作品
 
 以下十页 PPT 用来介绍工作流本身。文字与主要关系图形为原生对象，纸艺视觉为独立生成图片；英文版翻译相同内容并适配英文排版，不代表另一次独立能力测试。
@@ -42,7 +46,7 @@ Easy for PPT 原名 `ppt-design-collaboration`，由 Warriors 的演示制作需
 
 | 目录 | 用途 |
 | --- | --- |
-| `skills/easy-for-ppt/` | 完整主技能：8 份参考文档、3 个检查/测试脚本、场景评测输入、界面元数据 |
+| `skills/easy-for-ppt/` | 完整主技能：9 份参考文档、5 个检查/测试脚本、原生组件、场景评测输入、界面元数据 |
 | `skills/warriors-work-principles/` | 研究、判断、执行与真实结果审查 |
 | `skills/visual-task-gate/` | 视觉任务分类、路由与验收入口 |
 | `skills/pinterest-reference-design/` | 参考研究与设计迁移；来源不限于 Pinterest |

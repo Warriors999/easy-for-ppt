@@ -1,0 +1,168 @@
+{
+  "version": "1.1.0",
+  "date": "2026-11-05",
+  "scope": "local visual-execution update; not pushed",
+  "base_commit": "7661ec7",
+  "historical_source_manifest": "source-manifest.json",
+  "preservation": [
+    {
+      "path": "SKILL.md",
+      "before_sha256": "a3be193f51c2e24355ca63069777cbeb23e0b9c0a0f3d8cb6561ad9a04cb102b",
+      "installed_sha256": "91d8635f6cfb6855b0295606adaf692ef55ee400fb5134f8262fd67f9495e98c",
+      "preservation": "all original lines retained in order"
+    },
+    {
+      "path": "evals/evals.json",
+      "before_sha256": "5d4d831bb2751d16e45d7cd9c525ac973208518392cadd2939cc1d03cb4ca5a5",
+      "installed_sha256": "f2a2f271c967e6aeeb6dde5d51fd1f348193c1c5e6b1aba07731cbb873c2c0be",
+      "preservation": "all 25 original inputs retained as prefix"
+    },
+    {
+      "path": "references/content-planning-and-layout.md",
+      "before_sha256": "43ba4d7801fab91993e67e80ceec0d563032e3f249fdc48ee6b13b16c88e04bb",
+      "installed_sha256": "6f4af7a770bed43c788231320653296f1c67503080ab01ee47fae13745798988",
+      "preservation": "all original lines retained in order"
+    },
+    {
+      "path": "references/design-norms-index.md",
+      "before_sha256": "6ebc4a7933fab68fac3296dc076fb6c2fe574e3898819474194c7346b854cc8f",
+      "installed_sha256": "6ebc4a7933fab68fac3296dc076fb6c2fe574e3898819474194c7346b854cc8f",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "references/design-research.md",
+      "before_sha256": "349b6be61cd0c6db0717735666a2e897eaf5ea9ed84623fedc178aab366ff51a",
+      "installed_sha256": "349b6be61cd0c6db0717735666a2e897eaf5ea9ed84623fedc178aab366ff51a",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "references/image-first-production.md",
+      "before_sha256": "e0a62745e5c9828b398461cc5ed0aeb3d08f8439518187ffb6db273db47eb631",
+      "installed_sha256": "e0a62745e5c9828b398461cc5ed0aeb3d08f8439518187ffb6db273db47eb631",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "references/production-and-revisions.md",
+      "before_sha256": "c0331d7f459823195abf6213b8524dbb81088affdd285b01efd81637c048b8dd",
+      "installed_sha256": "61890350abf608be6876874a04c35548469e523360d439d7faf66f7f6410211b",
+      "preservation": "all original lines retained in order"
+    },
+    {
+      "path": "references/party-government.md",
+      "before_sha256": "bea14d45b3e65a2da8f7d628e6255f93f5ab1a185d1f94585e37219b433fbd4e",
+      "installed_sha256": "bea14d45b3e65a2da8f7d628e6255f93f5ab1a185d1f94585e37219b433fbd4e",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "references/reference-contract.md",
+      "before_sha256": "f6ca540a480401fbeb2ec667176fbd5473123b0f0d950e7570bd232c82d20305",
+      "installed_sha256": "f6ca540a480401fbeb2ec667176fbd5473123b0f0d950e7570bd232c82d20305",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "references/handoff.md",
+      "before_sha256": "e7c8c57775f31246d4ae4cbb36b33fdfb894e7949988e4e3ef92b9954739a111",
+      "installed_sha256": "e7c8c57775f31246d4ae4cbb36b33fdfb894e7949988e4e3ef92b9954739a111",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "before_sha256": "d0141f87ef92de6c803e085f1a302951838fcc1320ad9118ec7fd88572dcb9d8",
+      "installed_sha256": "d0141f87ef92de6c803e085f1a302951838fcc1320ad9118ec7fd88572dcb9d8",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "scripts/test_slide_audits.py",
+      "before_sha256": "2f1c1f37a9f6918a0fd461b8164082c7a920918a25ef13e6690310dc0f1ad754",
+      "installed_sha256": "2f1c1f37a9f6918a0fd461b8164082c7a920918a25ef13e6690310dc0f1ad754",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "scripts/pptx-content-audit.py",
+      "before_sha256": "1fbe3b9cdac816806358b2076150bfdf7646926087a1c4c803848139929980a7",
+      "installed_sha256": "1fbe3b9cdac816806358b2076150bfdf7646926087a1c4c803848139929980a7",
+      "preservation": "byte-identical"
+    },
+    {
+      "path": "scripts/slide-reference-audit.py",
+      "before_sha256": "4ffcc3bc4fb071f26b9d2528f7ead605130680732405b7daa33410bbf1004681",
+      "installed_sha256": "4ffcc3bc4fb071f26b9d2528f7ead605130680732405b7daa33410bbf1004681",
+      "preservation": "byte-identical"
+    }
+  ],
+  "resources": [
+    {
+      "path": "skills/easy-for-ppt/SKILL.md",
+      "change": "updated",
+      "sha256": "eb353cea408a985765ca15644acd16fa52657a95a709ad808f3c2ae5f326fcff",
+      "installed_sha256": "91d8635f6cfb6855b0295606adaf692ef55ee400fb5134f8262fd67f9495e98c"
+    },
+    {
+      "path": "skills/easy-for-ppt/references/content-planning-and-layout.md",
+      "change": "updated",
+      "sha256": "6f4af7a770bed43c788231320653296f1c67503080ab01ee47fae13745798988",
+      "installed_sha256": "6f4af7a770bed43c788231320653296f1c67503080ab01ee47fae13745798988"
+    },
+    {
+      "path": "skills/easy-for-ppt/references/production-and-revisions.md",
+      "change": "updated",
+      "sha256": "61890350abf608be6876874a04c35548469e523360d439d7faf66f7f6410211b",
+      "installed_sha256": "61890350abf608be6876874a04c35548469e523360d439d7faf66f7f6410211b"
+    },
+    {
+      "path": "skills/easy-for-ppt/evals/evals.json",
+      "change": "updated",
+      "sha256": "f2a2f271c967e6aeeb6dde5d51fd1f348193c1c5e6b1aba07731cbb873c2c0be",
+      "installed_sha256": "f2a2f271c967e6aeeb6dde5d51fd1f348193c1c5e6b1aba07731cbb873c2c0be"
+    },
+    {
+      "path": "skills/easy-for-ppt/references/visual-design-execution.md",
+      "change": "added",
+      "sha256": "178fa7df5445a5d973adc7e430c67cc2532b447cb01731b121642ff5fbbe3ee7",
+      "installed_sha256": "178fa7df5445a5d973adc7e430c67cc2532b447cb01731b121642ff5fbbe3ee7"
+    },
+    {
+      "path": "skills/easy-for-ppt/scripts/pptx-font-preflight.py",
+      "change": "added",
+      "sha256": "f7cded6d7849cffab063d0100ec426402b50986f3de1dfd1f3d45eb03e3d50a6",
+      "installed_sha256": "f7cded6d7849cffab063d0100ec426402b50986f3de1dfd1f3d45eb03e3d50a6"
+    },
+    {
+      "path": "skills/easy-for-ppt/scripts/test_font_preflight.py",
+      "change": "added",
+      "sha256": "917e00fd0e7bbe3248b4c417ab4afa00dfdca89464963f6578859d797d1808ca",
+      "installed_sha256": "917e00fd0e7bbe3248b4c417ab4afa00dfdca89464963f6578859d797d1808ca"
+    },
+    {
+      "path": "skills/easy-for-ppt/assets/native-components.cjs",
+      "change": "added",
+      "sha256": "44e482283413e769e1a5d39c4f268bba0333585e090be6e80cd00f00ac1dd917",
+      "installed_sha256": "44e482283413e769e1a5d39c4f268bba0333585e090be6e80cd00f00ac1dd917"
+    },
+    {
+      "path": "skills/easy-for-ppt/assets/visual-example.cjs",
+      "change": "added",
+      "sha256": "485c9c42ca7de073fa81ebb48ea0e7ee6bfc65a18be5bae625bad6ec75f33f96",
+      "installed_sha256": "485c9c42ca7de073fa81ebb48ea0e7ee6bfc65a18be5bae625bad6ec75f33f96"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "examples/visual-execution/visual-execution.pptx",
+      "sha256": "325733e2b9b9c91250828c93700a71cdc35404524a7a82531907891b27c12c3c",
+      "bytes": 129385
+    },
+    {
+      "path": "examples/visual-execution/visual-execution.pdf",
+      "sha256": "d310c9a0d19471169645b7abe4e26ad9c669a6c2ad76af810edbc69e57d5c4ff",
+      "bytes": 198197
+    },
+    {
+      "path": "examples/visual-execution/preview.png",
+      "sha256": "2624abbc5aede4edd85f0d594f4316e911300c98d4e3c633f5d2e5a6563c896e",
+      "bytes": 292882
+    }
+  ],
+  "source_publication_difference": "Installed host policy and public portable host policy remain distinct; pre-existing packaged evaluation adaptations retained.",
+  "validation_record": "UPGRADE-20261105.md"
+}

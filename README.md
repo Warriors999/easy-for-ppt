@@ -6,6 +6,10 @@
 
 Easy for PPT helps an AI assistant plan, design, produce, revise and inspect presentations. It preserves the complete custom workflow previously named `ppt-design-collaboration`, with its reference documents, audit scripts and evaluation scenarios. Three custom companion skills are also included. This is the independent workflow snapshot taken before the proposed PPT Master integration.
 
+## Local 1.1 update
+
+The complete planning and delivery workflow is preserved. Additions include an [execution guide](skills/easy-for-ppt/references/visual-design-execution.md), parameterized native helpers and a font-evidence tool. See the [change and validation record](docs/UPGRADE-20261105.md). The original ten-slide showcases remain intact; a [three-page native exercise](examples/visual-execution/visual-execution.pptx), [PDF](examples/visual-execution/visual-execution.pdf) and [preview](examples/visual-execution/preview.png) exercise the new resources. This is not a full comparative benchmark or proof of superiority over PPT Master.
+
 ## See the actual work
 
 The ten-slide showcase presents the workflow itself. It uses native text and basic diagram shapes plus an independent AI-generated paper-art image. The English edition translates the Chinese showcase and adapts the typesetting; it is not a separate capability benchmark.
@@ -42,14 +46,14 @@ The nodes can iterate. Existing work enters at the relevant stage. A node does n
 
 | Path | Purpose |
 | --- | --- |
-| `skills/easy-for-ppt/` | Complete renamed core skill: eight references, three audit/test scripts, scenarios and UI metadata |
+| `skills/easy-for-ppt/` | Complete core skill: nine references, five audit/test scripts, native resources, scenarios and UI metadata |
 | `skills/warriors-work-principles/` | Research, design judgment, execution and evidence-based review |
 | `skills/visual-task-gate/` | Visual task classification, routing and inspection |
 | `skills/pinterest-reference-design/` | Visual reference research and transfer; Pinterest is one possible source |
 | `docs/` | English/Chinese usage, workflow, dependencies, provenance and search index |
 | `examples/showcase/` | Original-design and branded Chinese/English PPTX, PDF, previews, build source and image |
 
-All 21 files from the four custom source modules are accounted for in the [source manifest](docs/source-manifest.json). Publication changes are limited to naming, portable host routing and supplemental documentation; this release does not select and discard workflow capabilities.
+All 21 files from the four original custom source modules are accounted for in the historical [1.0 source manifest](docs/source-manifest.json). That publication changed naming, portable host routing and supplemental documentation. The [1.1 update record](docs/UPGRADE-20261105.md) and [incremental manifest](docs/upgrade-manifest.20261105.json) describe the later additions; neither release selects and discards earlier workflow capabilities.
 
 ## Get started
 

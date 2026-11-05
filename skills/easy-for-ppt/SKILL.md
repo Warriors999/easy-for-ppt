@@ -124,6 +124,8 @@ python3 <skill-root>/scripts/slide-reference-audit.py audit 图片1.png 图片2.
 
 ## 设计与生产
 
+完整视觉设计或成稿仍像策划稿时，先读取 [视觉设计执行](references/visual-design-execution.md)，把每页的主张、证据和关系转成可实现的构图，再锁定字体、颜色与形状参数。中性策划框不直接当作最终容器；仅换色或通过包检查不能证明视觉完成。新系统使用真实内容页验证字体与密度，不只验证封面。已有批准的局部修改沿用原契约，不增加确认门。
+
 需要从头探索时先推荐有区别的方向；方向已定就执行，不强制每次再选两三版。新风格先以少量代表素材/页面验证；批量沿用已定视觉锚点，避免逐页随机漂移。
 
 语义、数字、单位、来源、主流程及异常逻辑优先核对；设计参考不能提供业务事实。效果样张可用位图，正式可编辑要求必须落实为目标软件对象。源文案与页面标签一一对应，局部改数同时检查关联结论和图形。
@@ -155,6 +157,8 @@ python3 <skill-root>/scripts/slide-reference-audit.py compare 视觉母版.png �
 
 交付实际文件/预览和最必要的使用说明；原稿、素材、视觉母版、生产稿清晰区分。说明本次改了哪里、保留什么、是否有未完成项。用户要提示词时给提示词，用户要素材或页面时交真实产物。完成本次范围即停止，不自动扩成全套、安装更多工具或转去其他服务。
 
+字体出现替换、主题继承或跨渲染器差异时，按 [视觉设计执行·字体取证](references/visual-design-execution.md#3-字体先做实际取证) 收集声明、运行环境与实际渲染证据；可运行 `scripts/pptx-font-preflight.py`，库存清单和家族匹配均不能代替字形检查。
+
 结构文案与显式字体检查可用 `python3 <skill-root>/scripts/pptx-content-audit.py 生产稿.pptx --expected-text 源文案.json --output ./qa/content.json`。源文案为 `{"slides":[{"text":"该页准确文字"}]}` 或 `{"slides":["该页准确文字"]}`，标点、空白与段落顺序须一致。字体清单不能证明已安装或实际显示正确，继承字体未解析时记为未知。图像对照检查原始尺寸与比例；同纵横比的分辨率归一化须显式加 `--normalize-resolution`，不拉伸隐藏比例错误。
 
 ## 参考文件
@@ -162,6 +166,7 @@ python3 <skill-root>/scripts/slide-reference-audit.py compare 视觉母版.png �
 - [场景规范索引](references/design-norms-index.md)：跨行业硬规范、来源与检查点。
 - [场景规范研究](references/design-research.md)：两轨研究、来源等级、规范卡模板。
 - [内容策划与内容页版式](references/content-planning-and-layout.md)：完整策划节点、策划稿边界、内容关系与版式选择。
+- [视觉设计执行](references/visual-design-execution.md)：策划到视觉的转译、字体实测、原生构图组件、内容页与整套审查。
 - [参考契约](references/reference-contract.md)：角色、权限、拆解表、优先级、生成与验收。
 - [党政党校场景](references/party-government.md)：字体、字号、色彩、版式、党徽、内容核对。
 - [先图后稿](references/image-first-production.md)：视觉母版、清洁底图、WPS/editppt、QA。

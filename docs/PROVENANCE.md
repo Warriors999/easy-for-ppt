@@ -34,3 +34,9 @@ The bundled image was generated for this showcase. No standalone font files are 
 This publication does not introduce a new blanket license or relicense third-party materials. Public access is not an additional redistribution grant. Contact the repository owner for reuse permissions when no applicable license is specified. External tools and referenced works retain their own licenses and terms.
 
 本次用户授权为公开上传与展示，未额外指定开源许可，因此不擅自替用户选择 MIT 等再分发授权。第三方引用与软件仍遵守各自条款。
+
+## Local 1.1 additions / 本机 1.1 补强
+
+The update preserves the complete earlier skill and original examples. New composition helpers, font-evidence code and the three-page native exercise were authored for this project; no PPT Master code, templates, images, fonts or guarded workflow files were imported. Prior locally generated comparison renders informed the analysis, but are not redistributed here. See [UPGRADE-20261105.md](UPGRADE-20261105.md) for scope and evidence.
+
+本次学习具体构图、字体取证与组件复用的方法；未把 PPT Master 当作唯一引擎，也未复制其代码或资源。原始来源清单保留为 1.0 历史记录，更新清单单独记录本次增量。
