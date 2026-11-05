@@ -1,0 +1,11 @@
+{
+  "original_showcase_sha256": "1c5a0146ba154d9efb840879c8bd2dd938ce2f0e14b07a043186c377b64b1682",
+  "published_original_showcase_sha256": "78e55decea489c548f5e20d5354df86b95a2104ce707c2db1680085805e5c125",
+  "original_copy_changes": "Only image description metadata containing local absolute paths was replaced. Slide content, layout and embedded assets were retained.",
+  "changed_parts": [
+    "ppt/slides/slide1.xml",
+    "ppt/slides/slide7.xml",
+    "ppt/slides/slide10.xml"
+  ],
+  "branded_editions": "Same design and content, renamed brand, English translation/typesetting, corrected cycle outline and slide 7 accent line; see builders."
+}

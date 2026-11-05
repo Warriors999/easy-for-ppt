@@ -1,0 +1,2227 @@
+{
+  "deck": "examples/showcase/Easy-for-PPT-showcase.en-US.pptx",
+  "ok": true,
+  "slides": [
+    {
+      "slide": 1,
+      "part": "ppt/slides/slide1.xml",
+      "text": "EASY FOR PPT\nFrom complexity\nto clear expression\nEasy for PPT\nContent planning  /  Visual design  /  Quality\nA PRACTICAL PRESENTATION WORKFLOW",
+      "native_objects": {
+        "shapes": 9,
+        "text_shapes": 6,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 38.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 38.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 38.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 38.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.47,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.47,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 6,
+        "runs_with_explicit_size": 6,
+        "runs_with_explicit_font_name": 6
+      },
+      "source_text_match": true,
+      "expected_text": "EASY FOR PPT\nFrom complexity\nto clear expression\nEasy for PPT\nContent planning  /  Visual design  /  Quality\nA PRACTICAL PRESENTATION WORKFLOW"
+    },
+    {
+      "slide": 2,
+      "part": "ppt/slides/slide2.xml",
+      "text": "01  /  THE JOURNEY\nOne workflow. A purpose for every step.\nFrom brief to delivery, content and design evolve through feedback.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n02\n01—03\nDefine the task\nGoals · Needs · Sources\n04—06\nOrganize content\nOutline · Sticky notes · Planning deck\n07—09\nDesign and deliver\nVisuals · Production · Acceptance\n01\n02\n03\n04\n05\n06\n07\n08\n09\nConnect the stages to fit the project. Each stage need not be a separate deliverable.",
+      "native_objects": {
+        "shapes": 38,
+        "text_shapes": 24,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.36,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.36,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.36,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.36,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.36,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.36,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 24,
+        "runs_with_explicit_size": 24,
+        "runs_with_explicit_font_name": 24
+      },
+      "source_text_match": true,
+      "expected_text": "01  /  THE JOURNEY\nOne workflow. A purpose for every step.\nFrom brief to delivery, content and design evolve through feedback.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n02\n01—03\nDefine the task\nGoals · Needs · Sources\n04—06\nOrganize content\nOutline · Sticky notes · Planning deck\n07—09\nDesign and deliver\nVisuals · Production · Acceptance\n01\n02\n03\n04\n05\n06\n07\n08\n09\nConnect the stages to fit the project. Each stage need not be a separate deliverable."
+    },
+    {
+      "slide": 3,
+      "part": "ppt/slides/slide3.xml",
+      "text": "02  /  DEFINE THE TASK\nAsk the right questions before designing.\nPurpose, audience, use conditions and evidence guide the presentation.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n03\nSTART WITH PURPOSE\nWho will see it?\nWhat should they learn?\nHow will it be used?\n01\nAudience + goal\nKnowledge, expectations, action\n02\nContext + limits\nTiming, devices, format, editing\n03\nContent + proof\nSources, facts, applicable norms",
+      "native_objects": {
+        "shapes": 23,
+        "text_shapes": 18,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.5,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.5,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 18,
+        "runs_with_explicit_size": 18,
+        "runs_with_explicit_font_name": 18
+      },
+      "source_text_match": true,
+      "expected_text": "02  /  DEFINE THE TASK\nAsk the right questions before designing.\nPurpose, audience, use conditions and evidence guide the presentation.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n03\nSTART WITH PURPOSE\nWho will see it?\nWhat should they learn?\nHow will it be used?\n01\nAudience + goal\nKnowledge, expectations, action\n02\nContext + limits\nTiming, devices, format, editing\n03\nContent + proof\nSources, facts, applicable norms"
+    },
+    {
+      "slide": 4,
+      "part": "ppt/slides/slide4.xml",
+      "text": "03  /  CONTENT PLANNING\nContent planning: from logic to the page\nThree increasingly concrete stages. Revisit earlier decisions when needed.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n04\n01\nWritten outline\nClarify the logic\nDefine the topic and key points\nSet the narrative order\n02\nDigital sticky notes\nOrganize the information\nSplit information into groups\nSet hierarchy and sequence\n03\nPlanning deck\nTest the page\nUse real text and neutral blocks\nCheck capacity and reading order",
+      "native_objects": {
+        "shapes": 24,
+        "text_shapes": 20,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.5,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.5,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.5,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.5,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.5,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.5,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 20,
+        "runs_with_explicit_size": 20,
+        "runs_with_explicit_font_name": 20
+      },
+      "source_text_match": true,
+      "expected_text": "03  /  CONTENT PLANNING\nContent planning: from logic to the page\nThree increasingly concrete stages. Revisit earlier decisions when needed.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n04\n01\nWritten outline\nClarify the logic\nDefine the topic and key points\nSet the narrative order\n02\nDigital sticky notes\nOrganize the information\nSplit information into groups\nSet hierarchy and sequence\n03\nPlanning deck\nTest the page\nUse real text and neutral blocks\nCheck capacity and reading order"
+    },
+    {
+      "slide": 5,
+      "part": "ppt/slides/slide5.xml",
+      "text": "04  /  FROM IDEA TO PAGE\nHow one idea becomes a page\nA practical example: turn the three levels of content planning into a slide.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n05\n01  One clear claim\n02  Group the notes\n03  Arrange the page\nCORE CLAIM\nThree levels of planning\nStart with the narrative order\nClaim\nGroup\nPriority\nOrder\nThree levels of content planning\nOutline\nNotes\nPlanning deck\nA planning deck uses real copy and simple blocks. Visual design builds on that structure.",
+      "native_objects": {
+        "shapes": 32,
+        "text_shapes": 20,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.69,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.69,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 11.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 11.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 20,
+        "runs_with_explicit_size": 20,
+        "runs_with_explicit_font_name": 20
+      },
+      "source_text_match": true,
+      "expected_text": "04  /  FROM IDEA TO PAGE\nHow one idea becomes a page\nA practical example: turn the three levels of content planning into a slide.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n05\n01  One clear claim\n02  Group the notes\n03  Arrange the page\nCORE CLAIM\nThree levels of planning\nStart with the narrative order\nClaim\nGroup\nPriority\nOrder\nThree levels of content planning\nOutline\nNotes\nPlanning deck\nA planning deck uses real copy and simple blocks. Visual design builds on that structure."
+    },
+    {
+      "slide": 6,
+      "part": "ppt/slides/slide6.xml",
+      "text": "05  /  CONTENT-LED LAYOUT\nUnderstand the relationship. Choose the layout.\nOne visual language can support different compositions as the content changes.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n06\nMain + support\nState the point, then expand\nComparison\nUse a consistent scale\nSequence\nMake the order visible\nCycle\nShow feedback and iteration\n1\n2\n3\nUse Bento, bands, radial layouts, divisions, cards or full images to suit the information.",
+      "native_objects": {
+        "shapes": 33,
+        "text_shapes": 17,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 17,
+        "runs_with_explicit_size": 17,
+        "runs_with_explicit_font_name": 17
+      },
+      "source_text_match": true,
+      "expected_text": "05  /  CONTENT-LED LAYOUT\nUnderstand the relationship. Choose the layout.\nOne visual language can support different compositions as the content changes.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n06\nMain + support\nState the point, then expand\nComparison\nUse a consistent scale\nSequence\nMake the order visible\nCycle\nShow feedback and iteration\n1\n2\n3\nUse Bento, bands, radial layouts, divisions, cards or full images to suit the information."
+    },
+    {
+      "slide": 7,
+      "part": "ppt/slides/slide7.xml",
+      "text": "06  /  VISUAL LANGUAGE\nA visual system connects every page.\nUnify color and type; vary emphasis, rhythm and composition with the content.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n07\nOrder\nand variety\nA coherent system with room to vary\nColor\nEmphasis\nType\nHierarchy\nImages\nMeaning\nSpace\nDensity",
+      "native_objects": {
+        "shapes": 22,
+        "text_shapes": 16,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 29.24,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 29.24,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 29.24,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 29.24,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 16,
+        "runs_with_explicit_size": 16,
+        "runs_with_explicit_font_name": 16
+      },
+      "source_text_match": true,
+      "expected_text": "06  /  VISUAL LANGUAGE\nA visual system connects every page.\nUnify color and type; vary emphasis, rhythm and composition with the content.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n07\nOrder\nand variety\nA coherent system with room to vary\nColor\nEmphasis\nType\nHierarchy\nImages\nMeaning\nSpace\nDensity"
+    },
+    {
+      "slide": 8,
+      "part": "ppt/slides/slide8.xml",
+      "text": "07  /  EDITABLE PRODUCTION\nDesigned to present. Built to edit.\nAgree how text, shapes, images and charts need to remain editable.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n08\nHeadings and copy: native text\nShapes\nAssets\nText\nEdit headings and body copy\nShapes\nAdjust shapes and colors\nCharts\nChoose the required editing depth\nImages\nReplace or crop independent assets",
+      "native_objects": {
+        "shapes": 30,
+        "text_shapes": 16,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.8,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.8,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 16,
+        "runs_with_explicit_size": 16,
+        "runs_with_explicit_font_name": 16
+      },
+      "source_text_match": true,
+      "expected_text": "07  /  EDITABLE PRODUCTION\nDesigned to present. Built to edit.\nAgree how text, shapes, images and charts need to remain editable.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n08\nHeadings and copy: native text\nShapes\nAssets\nText\nEdit headings and body copy\nShapes\nAdjust shapes and colors\nCharts\nChoose the required editing depth\nImages\nReplace or crop independent assets"
+    },
+    {
+      "slide": 9,
+      "part": "ppt/slides/slide9.xml",
+      "text": "08  /  QUALITY ASSURANCE\nQuality is checked in the exported file.\nCheck content, visuals, structure and real use. Each needs its own evidence.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n09\nQUALITY\nProduction\nis a beginning\nVerify the real file before delivery\n01\nContent + proof\nCheck copy, figures and sources\n02\nObjects and structure\nInspect native objects and editing\n03\nActual rendering\nReview type, hierarchy and clipping\n04\nUse and playback\nTest editor, reopen and slideshow",
+      "native_objects": {
+        "shapes": 28,
+        "text_shapes": 21,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.08,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.08,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.94,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.94,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.36,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.36,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.91,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.91,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.91,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.91,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.91,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.91,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.91,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.91,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 21,
+        "runs_with_explicit_size": 21,
+        "runs_with_explicit_font_name": 21
+      },
+      "source_text_match": true,
+      "expected_text": "08  /  QUALITY ASSURANCE\nQuality is checked in the exported file.\nCheck content, visuals, structure and real use. Each needs its own evidence.\nEASY FOR PPT  /  CONTENT · DESIGN · DELIVERY\n09\nQUALITY\nProduction\nis a beginning\nVerify the real file before delivery\n01\nContent + proof\nCheck copy, figures and sources\n02\nObjects and structure\nInspect native objects and editing\n03\nActual rendering\nReview type, hierarchy and clipping\n04\nUse and playback\nTest editor, reopen and slideshow"
+    },
+    {
+      "slide": 10,
+      "part": "ppt/slides/slide10.xml",
+      "text": "EASY FOR PPT\nGood content\ndeserves to be seen\nFrom planning and design to reliable delivery\nClear  /  Coherent  /  Usable",
+      "native_objects": {
+        "shapes": 7,
+        "text_shapes": 5,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 38.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 38.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 27.52,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 27.52,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.02,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.02,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Arial"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 5,
+        "runs_with_explicit_size": 5,
+        "runs_with_explicit_font_name": 5
+      },
+      "source_text_match": true,
+      "expected_text": "EASY FOR PPT\nGood content\ndeserves to be seen\nFrom planning and design to reliable delivery\nClear  /  Coherent  /  Usable"
+    }
+  ],
+  "issues": [],
+  "ok_scope": "no issues found in requested exact text and explicit slide declarations; unresolved inherited fonts are not a typography pass",
+  "font_check_scope": "explicit_slide_declarations_only",
+  "parameters": {
+    "min_font_size": null,
+    "allowed_fonts": [
+      "Arial"
+    ]
+  },
+  "limitations": [
+    "Only explicit slide XML font declarations are checked; inherited layout/master/theme fonts and sizes are unresolved.",
+    "Native object counts describe OOXML structure, not a guarantee of practical editability; pictures can contain flattened text.",
+    "Installed fonts, actual rendering, overflow, occlusion, reading order and visual fidelity are not verified.",
+    "Text extraction follows XML shape/paragraph order and excludes notes, chart text, embedded objects and image OCR."
+  ]
+}

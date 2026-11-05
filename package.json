@@ -1,0 +1,13 @@
+{
+  "name": "easy-for-ppt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Content-first presentation workflow and bilingual editable showcase",
+  "scripts": {
+    "showcase:zh": "node examples/showcase/build-showcase.cjs zh-CN",
+    "showcase:en": "node examples/showcase/build-showcase.cjs en-US"
+  },
+  "devDependencies": {
+    "pptxgenjs": "4.0.1"
+  }
+}

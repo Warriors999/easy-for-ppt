@@ -1,0 +1,196 @@
+{
+  "project": "Easy for PPT",
+  "version": "1.0.0",
+  "scope": "Full custom presentation workflow and its three custom companion skills; optional third-party execution backends are documented separately.",
+  "files": [
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "SKILL.md",
+      "published_file": "skills/easy-for-ppt/SKILL.md",
+      "source_sha256": "624c62344120e2aa65c1e882945a196a335a4a200b9e097007db86ad8c09c386",
+      "published_sha256": "1129682879fbc5564834f565773a26ba53a6f505ddad1186a14d0875d2a2d0bc",
+      "adapted": true
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "agents/openai.yaml",
+      "published_file": "skills/easy-for-ppt/agents/openai.yaml",
+      "source_sha256": "f6f0c4fe83a554f4c9fb28913e041dbe32f5793b2e0669a96805df4dc78da605",
+      "published_sha256": "d0141f87ef92de6c803e085f1a302951838fcc1320ad9118ec7fd88572dcb9d8",
+      "adapted": true
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "evals/evals.json",
+      "published_file": "skills/easy-for-ppt/evals/evals.json",
+      "source_sha256": "bd47bc912c0962acb0d5e9e14b1fc4664de020c479921631861498eaeb8f2a70",
+      "published_sha256": "5d4d831bb2751d16e45d7cd9c525ac973208518392cadd2939cc1d03cb4ca5a5",
+      "adapted": true
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/content-planning-and-layout.md",
+      "published_file": "skills/easy-for-ppt/references/content-planning-and-layout.md",
+      "source_sha256": "43ba4d7801fab91993e67e80ceec0d563032e3f249fdc48ee6b13b16c88e04bb",
+      "published_sha256": "43ba4d7801fab91993e67e80ceec0d563032e3f249fdc48ee6b13b16c88e04bb",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/design-norms-index.md",
+      "published_file": "skills/easy-for-ppt/references/design-norms-index.md",
+      "source_sha256": "6ebc4a7933fab68fac3296dc076fb6c2fe574e3898819474194c7346b854cc8f",
+      "published_sha256": "6ebc4a7933fab68fac3296dc076fb6c2fe574e3898819474194c7346b854cc8f",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/design-research.md",
+      "published_file": "skills/easy-for-ppt/references/design-research.md",
+      "source_sha256": "349b6be61cd0c6db0717735666a2e897eaf5ea9ed84623fedc178aab366ff51a",
+      "published_sha256": "349b6be61cd0c6db0717735666a2e897eaf5ea9ed84623fedc178aab366ff51a",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/handoff.md",
+      "published_file": "skills/easy-for-ppt/references/handoff.md",
+      "source_sha256": "e7c8c57775f31246d4ae4cbb36b33fdfb894e7949988e4e3ef92b9954739a111",
+      "published_sha256": "e7c8c57775f31246d4ae4cbb36b33fdfb894e7949988e4e3ef92b9954739a111",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/image-first-production.md",
+      "published_file": "skills/easy-for-ppt/references/image-first-production.md",
+      "source_sha256": "e0a62745e5c9828b398461cc5ed0aeb3d08f8439518187ffb6db273db47eb631",
+      "published_sha256": "e0a62745e5c9828b398461cc5ed0aeb3d08f8439518187ffb6db273db47eb631",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/party-government.md",
+      "published_file": "skills/easy-for-ppt/references/party-government.md",
+      "source_sha256": "bea14d45b3e65a2da8f7d628e6255f93f5ab1a185d1f94585e37219b433fbd4e",
+      "published_sha256": "bea14d45b3e65a2da8f7d628e6255f93f5ab1a185d1f94585e37219b433fbd4e",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/production-and-revisions.md",
+      "published_file": "skills/easy-for-ppt/references/production-and-revisions.md",
+      "source_sha256": "c0331d7f459823195abf6213b8524dbb81088affdd285b01efd81637c048b8dd",
+      "published_sha256": "c0331d7f459823195abf6213b8524dbb81088affdd285b01efd81637c048b8dd",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "references/reference-contract.md",
+      "published_file": "skills/easy-for-ppt/references/reference-contract.md",
+      "source_sha256": "f6ca540a480401fbeb2ec667176fbd5473123b0f0d950e7570bd232c82d20305",
+      "published_sha256": "f6ca540a480401fbeb2ec667176fbd5473123b0f0d950e7570bd232c82d20305",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "scripts/pptx-content-audit.py",
+      "published_file": "skills/easy-for-ppt/scripts/pptx-content-audit.py",
+      "source_sha256": "1fbe3b9cdac816806358b2076150bfdf7646926087a1c4c803848139929980a7",
+      "published_sha256": "1fbe3b9cdac816806358b2076150bfdf7646926087a1c4c803848139929980a7",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "scripts/slide-reference-audit.py",
+      "published_file": "skills/easy-for-ppt/scripts/slide-reference-audit.py",
+      "source_sha256": "4ffcc3bc4fb071f26b9d2528f7ead605130680732405b7daa33410bbf1004681",
+      "published_sha256": "4ffcc3bc4fb071f26b9d2528f7ead605130680732405b7daa33410bbf1004681",
+      "adapted": false
+    },
+    {
+      "module": "easy-for-ppt",
+      "original_module": "ppt-design-collaboration",
+      "source_file": "scripts/test_slide_audits.py",
+      "published_file": "skills/easy-for-ppt/scripts/test_slide_audits.py",
+      "source_sha256": "2f1c1f37a9f6918a0fd461b8164082c7a920918a25ef13e6690310dc0f1ad754",
+      "published_sha256": "2f1c1f37a9f6918a0fd461b8164082c7a920918a25ef13e6690310dc0f1ad754",
+      "adapted": false
+    },
+    {
+      "module": "warriors-work-principles",
+      "original_module": "warriors-work-principles",
+      "source_file": "SKILL.md",
+      "published_file": "skills/warriors-work-principles/SKILL.md",
+      "source_sha256": "a346e1a17d09a69f90783a72beff8199260f19367b79b32ae6956c47a5641b80",
+      "published_sha256": "a346e1a17d09a69f90783a72beff8199260f19367b79b32ae6956c47a5641b80",
+      "adapted": false
+    },
+    {
+      "module": "warriors-work-principles",
+      "original_module": "warriors-work-principles",
+      "source_file": "references/visual-review.md",
+      "published_file": "skills/warriors-work-principles/references/visual-review.md",
+      "source_sha256": "f0382ad70921ee1a6d3a3122073b1ff67c91814e6a16576cd63b7d9827e990b0",
+      "published_sha256": "f0382ad70921ee1a6d3a3122073b1ff67c91814e6a16576cd63b7d9827e990b0",
+      "adapted": false
+    },
+    {
+      "module": "visual-task-gate",
+      "original_module": "visual-task-gate",
+      "source_file": "SKILL.md",
+      "published_file": "skills/visual-task-gate/SKILL.md",
+      "source_sha256": "bdb2cd5edc3b1072633ce2494c85fd49ff4ef70bbfbab51b08c2cc9850461a64",
+      "published_sha256": "1abc603e6cbc521586f92daeb0b69555fc5668b0a4ba9f01ee21e661b391700a",
+      "adapted": true
+    },
+    {
+      "module": "pinterest-reference-design",
+      "original_module": "pinterest-reference-design",
+      "source_file": "SKILL.md",
+      "published_file": "skills/pinterest-reference-design/SKILL.md",
+      "source_sha256": "944c84d3366c4342dc3e8e7ab16c765ed05b6ee53fa6fbe98f78c1593f15d633",
+      "published_sha256": "4dd352f7b0bc5d43997a2dfad1b665b839009bb5f65f0dd90328d80ca8d1c923",
+      "adapted": true
+    },
+    {
+      "module": "pinterest-reference-design",
+      "original_module": "pinterest-reference-design",
+      "source_file": "evals/evals.json",
+      "published_file": "skills/pinterest-reference-design/evals/evals.json",
+      "source_sha256": "141bc4ec87ae46302eb7199b431bd43e2b19449d2cf925bd23138e54f9ff69e3",
+      "published_sha256": "141bc4ec87ae46302eb7199b431bd43e2b19449d2cf925bd23138e54f9ff69e3",
+      "adapted": false
+    },
+    {
+      "module": "pinterest-reference-design",
+      "original_module": "pinterest-reference-design",
+      "source_file": "references/source-selection.md",
+      "published_file": "skills/pinterest-reference-design/references/source-selection.md",
+      "source_sha256": "78c90b62dd1fa34d489ad1d51d1d7e783e124322bb31f319162e2e5dab9125e6",
+      "published_sha256": "78c90b62dd1fa34d489ad1d51d1d7e783e124322bb31f319162e2e5dab9125e6",
+      "adapted": false
+    },
+    {
+      "module": "pinterest-reference-design",
+      "original_module": "pinterest-reference-design",
+      "source_file": "references/transfer-and-review.md",
+      "published_file": "skills/pinterest-reference-design/references/transfer-and-review.md",
+      "source_sha256": "b180869b61471445118065704bf8e778d82ffe88ff7bd9c4d40374b7630eec0e",
+      "published_sha256": "b180869b61471445118065704bf8e778d82ffe88ff7bd9c4d40374b7630eec0e",
+      "adapted": false
+    }
+  ]
+}

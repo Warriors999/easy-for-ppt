@@ -1,0 +1,2227 @@
+{
+  "deck": "examples/showcase/Easy-for-PPT-showcase.zh-CN.pptx",
+  "ok": true,
+  "slides": [
+    {
+      "slide": 1,
+      "part": "ppt/slides/slide1.xml",
+      "text": "EASY FOR PPT\n从复杂内容\n到清晰表达\nEasy for PPT · 工作流能力展示\n内容策划  /  视觉设计  /  制作验收\nA PRACTICAL PRESENTATION WORKFLOW",
+      "native_objects": {
+        "shapes": 9,
+        "text_shapes": 6,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 44.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 44.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 44.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 44.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 6,
+        "runs_with_explicit_size": 6,
+        "runs_with_explicit_font_name": 6
+      },
+      "source_text_match": true,
+      "expected_text": "EASY FOR PPT\n从复杂内容\n到清晰表达\nEasy for PPT · 工作流能力展示\n内容策划  /  视觉设计  /  制作验收\nA PRACTICAL PRESENTATION WORKFLOW"
+    },
+    {
+      "slide": 2,
+      "part": "ppt/slides/slide2.xml",
+      "text": "01  /  THE JOURNEY\n一条路径，让每一步都有明确作用\n从任务到交付，内容和设计可以根据反馈往返调整。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n02\n01—03\n定义任务\n目标 · 需求 · 资料\n04—06\n组织内容\n文字大纲 · 数字便签 · 策划稿\n07—09\n设计与交付\n视觉设计 · 正式制作 · 验收交付\n01\n02\n03\n04\n05\n06\n07\n08\n09\n各节点可按项目需要衔接，不必每一步都单独交文件。",
+      "native_objects": {
+        "shapes": 38,
+        "text_shapes": 24,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 24.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 24.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 24,
+        "runs_with_explicit_size": 24,
+        "runs_with_explicit_font_name": 24
+      },
+      "source_text_match": true,
+      "expected_text": "01  /  THE JOURNEY\n一条路径，让每一步都有明确作用\n从任务到交付，内容和设计可以根据反馈往返调整。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n02\n01—03\n定义任务\n目标 · 需求 · 资料\n04—06\n组织内容\n文字大纲 · 数字便签 · 策划稿\n07—09\n设计与交付\n视觉设计 · 正式制作 · 验收交付\n01\n02\n03\n04\n05\n06\n07\n08\n09\n各节点可按项目需要衔接，不必每一步都单独交文件。"
+    },
+    {
+      "slide": 3,
+      "part": "ppt/slides/slide3.xml",
+      "text": "02  /  DEFINE THE TASK\n做页面之前，先把问题问对\n目标、受众、使用环境与内容依据，共同决定表达方式。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n03\n从目标出发\n谁会看？\n希望他们理解什么？\n最后如何使用？\n01\n受众与目标\n听众已有认知、期望和行动\n02\n场景与约束\n时间、设备、格式和编辑需求\n03\n内容与依据\n资料来源、事实核对与适用规范",
+      "native_objects": {
+        "shapes": 23,
+        "text_shapes": 18,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 17.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 17.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 25.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 25.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 25.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 25.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 18,
+        "runs_with_explicit_size": 18,
+        "runs_with_explicit_font_name": 18
+      },
+      "source_text_match": true,
+      "expected_text": "02  /  DEFINE THE TASK\n做页面之前，先把问题问对\n目标、受众、使用环境与内容依据，共同决定表达方式。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n03\n从目标出发\n谁会看？\n希望他们理解什么？\n最后如何使用？\n01\n受众与目标\n听众已有认知、期望和行动\n02\n场景与约束\n时间、设备、格式和编辑需求\n03\n内容与依据\n资料来源、事实核对与适用规范"
+    },
+    {
+      "slide": 4,
+      "part": "ppt/slides/slide4.xml",
+      "text": "03  /  CONTENT PLANNING\n内容策划：从逻辑到真实页面\n三个阶段逐步具体化；发现问题时可以返回调整。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n04\n01\n文字大纲\n理清逻辑\n梳理主题、章节与观点\n确定讲述顺序\n02\n数字便签\n重组信息\n拆分信息并归类分组\n安排主次与先后\n03\n策划稿\n检验页面\n放入真实文字与板块\n检查容量和阅读顺序",
+      "native_objects": {
+        "shapes": 24,
+        "text_shapes": 20,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 25.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 25.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 25.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 25.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 25.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 25.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 20,
+        "runs_with_explicit_size": 20,
+        "runs_with_explicit_font_name": 20
+      },
+      "source_text_match": true,
+      "expected_text": "03  /  CONTENT PLANNING\n内容策划：从逻辑到真实页面\n三个阶段逐步具体化；发现问题时可以返回调整。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n04\n01\n文字大纲\n理清逻辑\n梳理主题、章节与观点\n确定讲述顺序\n02\n数字便签\n重组信息\n拆分信息并归类分组\n安排主次与先后\n03\n策划稿\n检验页面\n放入真实文字与板块\n检查容量和阅读顺序"
+    },
+    {
+      "slide": 5,
+      "part": "ppt/slides/slide5.xml",
+      "text": "04  /  FROM IDEA TO PAGE\n同一条信息，如何逐步变成页面\n以“内容策划的三个层次”为例，看到每一步实际解决的问题。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n05\n01  一句观点\n02  便签分组\n03  页面安排\n核心观点\n策划有三个层次\n先确定讲述顺序\n观点\n归类\n主次\n顺序\n内容策划的三个层次\n大纲\n便签\n策划稿\n策划稿使用真实文字与基础板块排版；视觉设计在此基础上展开。",
+      "native_objects": {
+        "shapes": 32,
+        "text_shapes": 20,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 21.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 21.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 11.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 11.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 20,
+        "runs_with_explicit_size": 20,
+        "runs_with_explicit_font_name": 20
+      },
+      "source_text_match": true,
+      "expected_text": "04  /  FROM IDEA TO PAGE\n同一条信息，如何逐步变成页面\n以“内容策划的三个层次”为例，看到每一步实际解决的问题。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n05\n01  一句观点\n02  便签分组\n03  页面安排\n核心观点\n策划有三个层次\n先确定讲述顺序\n观点\n归类\n主次\n顺序\n内容策划的三个层次\n大纲\n便签\n策划稿\n策划稿使用真实文字与基础板块排版；视觉设计在此基础上展开。"
+    },
+    {
+      "slide": 6,
+      "part": "ppt/slides/slide6.xml",
+      "text": "05  /  CONTENT-LED LAYOUT\n先识别信息关系，再选择版式\n同一套视觉语言，可以根据内容采用不同的构图。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n06\n总分\n先结论，再展开\n并列\n同尺度，便于比较\n递进\n让先后顺序可见\n循环\n表达反馈与迭代\n1\n2\n3\nBento、拦腰、环绕、分隔、卡片和全图，按信息需求灵活选用。",
+      "native_objects": {
+        "shapes": 33,
+        "text_shapes": 17,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 17,
+        "runs_with_explicit_size": 17,
+        "runs_with_explicit_font_name": 17
+      },
+      "source_text_match": true,
+      "expected_text": "05  /  CONTENT-LED LAYOUT\n先识别信息关系，再选择版式\n同一套视觉语言，可以根据内容采用不同的构图。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n06\n总分\n先结论，再展开\n并列\n同尺度，便于比较\n递进\n让先后顺序可见\n循环\n表达反馈与迭代\n1\n2\n3\nBento、拦腰、环绕、分隔、卡片和全图，按信息需求灵活选用。"
+    },
+    {
+      "slide": 7,
+      "part": "ppt/slides/slide7.xml",
+      "text": "06  /  VISUAL LANGUAGE\n视觉系统，让每一页属于同一个故事\n统一色彩与字体，同时让重点、节奏和构图随内容变化。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n07\n秩序\n与变化\n不是给所有页面套同一张模板\n色彩\n区分重点\n字体\n建立层级\n图像\n服务内容\n留白\n控制密度",
+      "native_objects": {
+        "shapes": 22,
+        "text_shapes": 16,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 34.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 34.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 34.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 34.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 16.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 16.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 12.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 12.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 16,
+        "runs_with_explicit_size": 16,
+        "runs_with_explicit_font_name": 16
+      },
+      "source_text_match": true,
+      "expected_text": "06  /  VISUAL LANGUAGE\n视觉系统，让每一页属于同一个故事\n统一色彩与字体，同时让重点、节奏和构图随内容变化。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n07\n秩序\n与变化\n不是给所有页面套同一张模板\n色彩\n区分重点\n字体\n建立层级\n图像\n服务内容\n留白\n控制密度"
+    },
+    {
+      "slide": 8,
+      "part": "ppt/slides/slide8.xml",
+      "text": "07  /  EDITABLE PRODUCTION\n设计完成后，文件还要方便修改\n制作前约定文字、形状、图片和图表各自的编辑深度。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n08\n标题与正文：原生文本\n图形\n素材\n文字\n可以修改标题和正文\n图形\n独立调整形状与颜色\n图表\n根据需要选择可编辑方式\n图片\n可替换或裁切的独立素材",
+      "native_objects": {
+        "shapes": 30,
+        "text_shapes": 16,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 20.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 20.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 16,
+        "runs_with_explicit_size": 16,
+        "runs_with_explicit_font_name": 16
+      },
+      "source_text_match": true,
+      "expected_text": "07  /  EDITABLE PRODUCTION\n设计完成后，文件还要方便修改\n制作前约定文字、形状、图片和图表各自的编辑深度。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n08\n标题与正文：原生文本\n图形\n素材\n文字\n可以修改标题和正文\n图形\n独立调整形状与颜色\n图表\n根据需要选择可编辑方式\n图片\n可替换或裁切的独立素材"
+    },
+    {
+      "slide": 9,
+      "part": "ppt/slides/slide9.xml",
+      "text": "08  /  QUALITY ASSURANCE\n真正的验收，发生在导出的文件里\n内容、视觉、结构和使用表现分别检查，证据互不替代。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n09\nQUALITY\n完成制作\n只是起点\n实际文件可用，才准备交付\n01\n内容与依据\n核对文字、数字和来源\n02\n对象与结构\n检查文字、图形与编辑能力\n03\n真实渲染\n逐页检查字体、层级和遮挡\n04\n使用与放映\n核实目标软件、保存重开和播放",
+      "native_objects": {
+        "shapes": 28,
+        "text_shapes": 21,
+        "pictures": 0,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 28.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 28.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 8.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 8.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 9.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 9.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 29.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 29.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 29.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 29.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 19.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 19.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 19.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 19.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 19.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 19.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 13.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 13.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 19.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 19.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 14.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 14.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 21,
+        "runs_with_explicit_size": 21,
+        "runs_with_explicit_font_name": 21
+      },
+      "source_text_match": true,
+      "expected_text": "08  /  QUALITY ASSURANCE\n真正的验收，发生在导出的文件里\n内容、视觉、结构和使用表现分别检查，证据互不替代。\nPPT WORKFLOW   /   内容策划 · 视觉设计 · 制作交付\n09\nQUALITY\n完成制作\n只是起点\n实际文件可用，才准备交付\n01\n内容与依据\n核对文字、数字和来源\n02\n对象与结构\n检查文字、图形与编辑能力\n03\n真实渲染\n逐页检查字体、层级和遮挡\n04\n使用与放映\n核实目标软件、保存重开和播放"
+    },
+    {
+      "slide": 10,
+      "part": "ppt/slides/slide10.xml",
+      "text": "EASY FOR PPT\n好内容\n值得被看见\n从策划，到设计，再到可靠交付\n清晰  /  有序  /  可用",
+      "native_objects": {
+        "shapes": 7,
+        "text_shapes": 5,
+        "pictures": 1,
+        "groups": 0,
+        "connectors": 0,
+        "graphic_frames": 0,
+        "tables": 0
+      },
+      "explicit_font_declarations": [
+        {
+          "property_kind": "rPr",
+          "size_pt": 10.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 10.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 43.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 43.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 43.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 43.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 18.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 18.0,
+          "fonts": []
+        },
+        {
+          "property_kind": "rPr",
+          "size_pt": 15.0,
+          "fonts": [
+            "Heiti SC"
+          ]
+        },
+        {
+          "property_kind": "endParaRPr",
+          "size_pt": 15.0,
+          "fonts": []
+        }
+      ],
+      "runs_without_explicit_size": 0,
+      "font_coverage": {
+        "status": "complete_explicit_runs",
+        "text_runs": 5,
+        "runs_with_explicit_size": 5,
+        "runs_with_explicit_font_name": 5
+      },
+      "source_text_match": true,
+      "expected_text": "EASY FOR PPT\n好内容\n值得被看见\n从策划，到设计，再到可靠交付\n清晰  /  有序  /  可用"
+    }
+  ],
+  "issues": [],
+  "ok_scope": "no issues found in requested exact text and explicit slide declarations; unresolved inherited fonts are not a typography pass",
+  "font_check_scope": "explicit_slide_declarations_only",
+  "parameters": {
+    "min_font_size": null,
+    "allowed_fonts": [
+      "Heiti SC"
+    ]
+  },
+  "limitations": [
+    "Only explicit slide XML font declarations are checked; inherited layout/master/theme fonts and sizes are unresolved.",
+    "Native object counts describe OOXML structure, not a guarantee of practical editability; pictures can contain flattened text.",
+    "Installed fonts, actual rendering, overflow, occlusion, reading order and visual fidelity are not verified.",
+    "Text extraction follows XML shape/paragraph order and excludes notes, chart text, embedded objects and image OCR."
+  ]
+}
