@@ -1,4 +1,6 @@
-# Easy for PPT v2.0.0-alpha.2
+# Easy for PPT v2.0.0-alpha.3
+
+同文案多方案设计支持按页编排图片、路径和原生文字，逐页拦截只换背景的候选。
 
 [个人审美学习与多页自动试排](skills/easy-for-ppt/references/autonomous.md) · [示例输入](examples/design-lab/night.json)
 

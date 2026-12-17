@@ -8,3 +8,5 @@ node_modules/
 *.pem
 *.key
 .local/
+
+/examples/design-lab/night-plans.json

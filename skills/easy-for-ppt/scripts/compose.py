@@ -31,6 +31,28 @@ def deck():
     return d
 
 
+def textbox(slide, font, value, x, y, w, h, size, color, bold=False):
+    obj = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
+    frame = obj.text_frame
+    frame.auto_size = None
+    frame.word_wrap = True
+    frame.margin_top = frame.margin_bottom = frame.margin_left = frame.margin_right = 0
+    frame.vertical_anchor = MSO_ANCHOR.TOP
+    p = frame.paragraphs[0]
+    p.space_after = p.space_before = Pt(0)
+    p.line_spacing = 1.14
+    r = p.add_run()
+    r.text = value
+    r.font.name = font
+    ea = OxmlElement("a:ea")
+    ea.set("typeface", font)
+    r._r.get_or_add_rPr().append(ea)
+    r.font.size = Pt(size)
+    r.font.bold = bold
+    r.font.color.rgb = RGBColor.from_string(color)
+    return obj
+
+
 def draw(d, page, mode, dark, font, number):
     slide = d.slides.add_slide(d.slide_layouts[6])
     bg, fg, muted, accent, rule = (
@@ -52,26 +74,7 @@ def draw(d, page, mode, dark, font, number):
         obj._element.remove(obj._element.txBody)
 
     def text(value, x, y, w, h, size, color=fg, bold=False):
-        obj = slide.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h))
-        frame = obj.text_frame
-        frame.auto_size = None
-        frame.word_wrap = True
-        frame.margin_top = frame.margin_bottom = frame.margin_left = (
-            frame.margin_right
-        ) = 0
-        frame.vertical_anchor = MSO_ANCHOR.TOP
-        p = frame.paragraphs[0]
-        p.space_after = p.space_before = Pt(0)
-        p.line_spacing = 1.14
-        r = p.add_run()
-        r.text = value
-        r.font.name = font
-        ea = OxmlElement("a:ea")
-        ea.set("typeface", font)
-        r._r.get_or_add_rPr().append(ea)
-        r.font.size = Pt(size)
-        r.font.bold = bold
-        r.font.color.rgb = RGBColor.from_string(color)
+        textbox(slide, font, value, x, y, w, h, size, color, bold)
 
     text(page["section"], 0.7, 0.43, 10, 0.37, 13, accent, True)
     text(str(number).zfill(2), 12.08, 0.43, 0.65, 0.37, 13, muted)

@@ -1,4 +1,6 @@
-# Easy for PPT v2.0.0-alpha.2
+# Easy for PPT v2.0.0-alpha.3
+
+Compose pictures, paths and editable text per page. Reject cosmetic-only variants using native text geometry.
 
 [Local preference learning and editable deck generation](skills/easy-for-ppt/references/autonomous.md) · [Sample input](examples/design-lab/night.json)
 

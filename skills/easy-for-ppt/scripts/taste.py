@@ -47,7 +47,29 @@ def features(slide):
         and not getattr(s, "text", "").strip()
         for s in shapes
     )
+    width = slide.part.package.presentation_part.presentation.slide_width
+    title = max(
+        texts,
+        key=lambda s: max(
+            (r.font.size or 0 for p in s.text_frame.paragraphs for r in p.runs),
+            default=0,
+        ),
+    )
     result = {
+        "title_x": round(max(0, min(1, (title.left + title.width / 2) / width)), 4),
+        "title_y": round(max(0, min(1, (title.top + title.height / 2) / height)), 4),
+        "picture_area": round(
+            min(
+                1,
+                sum(
+                    s.width * s.height
+                    for s in shapes
+                    if s.shape_type == MSO_SHAPE_TYPE.PICTURE
+                )
+                / (width * height),
+            ),
+            4,
+        ),
         "vertical": round(cx / max(0.001, cx + cy), 4),
         "graphic": round(min(1, graphics / max(1, len(body))), 4),
     }
