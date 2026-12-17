@@ -1,4 +1,6 @@
-# Easy for PPT v2.0.0-alpha.1
+# Easy for PPT v2.0.0-alpha.2
+
+[个人审美学习与多页自动试排](skills/easy-for-ppt/references/autonomous.md) · [示例输入](examples/design-lab/night.json)
 
 本地实验版 · [同文案试排、真实渲染与匿名评审](skills/easy-for-ppt/references/design-lab.md)。稳定版为 v1.2.0。
 

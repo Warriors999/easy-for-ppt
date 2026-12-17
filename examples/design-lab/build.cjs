@@ -10,7 +10,7 @@ const fields = copy.split('\n');
 if (fields.length !== 20 || fs.existsSync(out)) throw Error('Expected 20 fields and a new directory');
 fs.mkdirSync(out, {recursive:true});
 fs.writeFileSync(path.join(out,'expected.json'),JSON.stringify({slides:[{text:copy,min_text_shapes:20}]}));
-execFileSync('python3',['-c',`
+execFileSync(process.env.EASY_PYTHON || 'python3',['-c',`
 from pptx import Presentation
 import sys
 p=Presentation(sys.argv[1])

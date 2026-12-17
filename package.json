@@ -1,6 +1,6 @@
 {
   "name": "easy-for-ppt",
-  "version": "2.0.0-alpha.1",
+  "version": "2.0.0-alpha.2",
   "private": true,
   "description": "Content-first presentation workflow and bilingual editable showcase",
   "scripts": {

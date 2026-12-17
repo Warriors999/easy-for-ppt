@@ -1,4 +1,6 @@
-# Easy for PPT v2.0.0-alpha.1
+# Easy for PPT v2.0.0-alpha.2
+
+[Local preference learning and editable deck generation](skills/easy-for-ppt/references/autonomous.md) · [Sample input](examples/design-lab/night.json)
 
 Local experiment · [Compare editable layouts with fixed copy](skills/easy-for-ppt/references/design-lab.md). Stable baseline: v1.2.0.
 

@@ -80,6 +80,7 @@ def compare(decks, expected, out):
         stage.mkdir(mode=0o700)
         seen = set()
         key = {}
+        bindings = {}
         for label, deck in zip('ABCDE', candidates):
             png = render(deck, Path(tmp) / label)
             with Image.open(png) as image:
@@ -89,10 +90,13 @@ def compare(decks, expected, out):
             if digest in seen:
                 raise ValueError('identical render detected')
             seen.add(digest)
+            bindings[label] = [hashlib.sha256(png.read_bytes()).hexdigest(),
+                               hashlib.sha256(deck.read_bytes()).hexdigest()]
             shutil.move(png, stage / (label + '.png'))
             key[label] = str(deck)
         (stage / 'key.json').write_text(json.dumps(key, ensure_ascii=False, indent=2) + '\n',
                                         encoding='utf-8')
+        (stage/'sources.json').write_text(json.dumps(bindings), encoding='utf-8')
         stage.rename(out)
 
 
