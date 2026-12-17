@@ -1,6 +1,6 @@
 ---
 name: easy-for-ppt
-description: "Use for any presentation, slide, background, or deck task in any domain. Check applicable scenario norms proportionally; require visual approval only for user-selected image-first production. Also covers 党政、党校、党课、党建、汇报 PPT, reference fidelity, typography, and image-first production. 不用于与演示设计无关的普通文件转换。"
+description: "用于 PPT / PowerPoint / WPS 演示的内容策划、参考分析、背景与母版设计、原生制作、局部返稿、图片转可编辑及 PPTX 验收。覆盖党政党校、企业汇报等场景。普通图片任务与无设计要求的文件转换除外。"
 ---
 
 <!-- codex-skill-reread:v1 -->
@@ -12,6 +12,22 @@ description: "Use for any presentation, slide, background, or deck task in any d
 围绕用户本次任务交付高质量成果。用户可从任意环节进入并掌控目标、偏好和最终取舍。AI 完成授权范围内自己能够完成的工作，仅将确有能力障碍的最小部分交给人；不默认制作整套 PPT，也不默认把精修留给用户。
 
 完整新做或内容重构时，在风格样式设计前先完成内容策划：核心问题与目标对齐 → 需求调研 → 内容资料检索与依据核对 → 文字大纲 → 数字便签板块大纲 → 仅含文字与板块排版的策划稿。之后衔接既有视觉设计稿、正式制作、真实文件验收与交付。场景规范研究仍按下文第 0 门执行；内容调研与视觉参考研究各有用途。节点可反复迭代，不强制每步单独交文件或设置确认门；已有稿件与局部任务从所需阶段进入。具体做法见 [内容策划与内容页版式](references/content-planning-and-layout.md)。
+
+## 按需调用
+
+| 请求 | 最小工作与交付 |
+|---|---|
+| 需求/逻辑/流程 | 按所需范围梳理目标、依据、文字大纲、数字便签板块大纲和策划稿；交付可用结构与文案，不自动进入视觉制作 |
+| PPT 实际制作（新做/换风格/单页/返稿） | 先新建或复核规范卡，有参考图时再出参考契约；按授权范围交付真实页面 |
+| 找参考/定风格 | 用 `pinterest-reference-design` 找具体作品、提规则、推荐方向；到研究请求为止 |
+| 背景/插画/特效 | 明确画布、文字安全区、独立部件与编辑深度；交付真实素材 |
+| 单页/视觉样张 | 用该页真实信息量，沿用相邻页风格；按请求交样张或原生页面 |
+| 局部修改/返稿 | 定位最新版和指定对象，只改授权范围，复核受影响内容 |
+| 只要视觉图/母版 | 交付请求的视觉成果；仅约定先图后稿时等确认，不自行转原生稿或扩成整套 |
+| 图片转可编辑 | 先判断文字/图层/动画需求，选 WPS、`editppt` 或手排；验收真对象 |
+| 导出/组装/动画 | 选择最短转换路径，先验证一个代表对象/页面，再扩大 |
+
+视觉任务先读 `visual-task-gate`、`warriors-work-principles` 和适用的执行技能。只读检查已有文件时先取证，按要求报告问题，不自动改稿。下文的设计步骤按本次产物执行。
 
 ## 四道门
 
@@ -102,23 +118,7 @@ python3 <skill-root>/scripts/slide-reference-audit.py audit 图片1.png 图片2.
 
 原生是硬要求且没有可行通道时，明确以“原生部分未完成”结束，列具体阻塞及已完成内容；只有用户接受替代交付后才按替代范围继续。完成状态按本次要求判断，原生接口缺口不能靠增加工作流文字宣称解决。
 
-## 按需调用
-
-| 请求 | 最小工作与交付 |
-|---|---|
-| 需求/逻辑/流程 | 按所需范围梳理目标、依据、文字大纲、数字便签板块大纲和策划稿；交付可用结构与文案，不自动进入视觉制作 |
-| PPT 实际制作（新做/换风格/单页/返稿） | 先新建或复核规范卡，有参考图时再出参考契约；按授权范围交付真实页面 |
-| 找参考/定风格 | 用 `pinterest-reference-design` 找具体作品、提规则、推荐方向；到研究请求为止 |
-| 背景/插画/特效 | 明确画布、文字安全区、独立部件与编辑深度；交付真实素材 |
-| 单页/视觉样张 | 用该页真实信息量，沿用相邻页风格；按请求交样张或原生页面 |
-| 局部修改/返稿 | 定位最新版和指定对象，只改授权范围，复核受影响内容 |
-| 只要视觉图/母版 | 交付请求的视觉成果；仅约定先图后稿时等确认，不自行转原生稿或扩成整套 |
-| 图片转可编辑 | 先判断文字/图层/动画需求，选 WPS、`editppt` 或手排；验收真对象 |
-| 导出/组装/动画 | 选择最短转换路径，先验证一个代表对象/页面，再扩大 |
-
-遵循 `visual-task-gate` 和 `warriors-work-principles`。规范研究对每个 PPT 任务都做：新场景新建规范卡，老项目复核旧卡并写明沿用日期，局部任务也不能跳过。视觉参考用现有稿做最小审计即可。不因提到 PPT 就自动生成整套，也不让一个背景任务经过所有技能。
-
-选择当前可用的执行技能并读取它：图片沿用户规范与 OpenAI-Compatible Images 插件路由；视觉输入使用适用的 vision 能力；实际读写 PPTX 才加载对应演示技能。直接操作 Figma/Sketch 时确认接口并读取适用技能，不把接口存在当成本次已成功操作。动效区分原生点击序列与视频素材，按类型选工具。
+选择当前可用的执行技能并读取它：生图与修图先读 [图片路由](../../docs/IMAGE-ROUTING.md) 和宿主适用规范，按当前 AGENTS.md、用户指定与会话实际工具选择并读取对应技能，保留已有画布绑定，失败不自动换线；视觉输入使用适用的 vision 能力；实际读写 PPTX 才加载对应演示技能。直接操作 Figma/Sketch 时确认接口并读取适用技能，不把接口存在当成本次已成功操作。动效区分原生点击序列与视频素材，按类型选工具。
 
 **通用演示技能里的“每页必须有视觉元素”“正文 14–16pt”等建议只是模板经验，不是规范。** 以本任务的规范卡为准；党政/党校场景另见 [党政党校场景](references/party-government.md)。
 
@@ -132,7 +132,7 @@ python3 <skill-root>/scripts/slide-reference-audit.py audit 图片1.png 图片2.
 
 图像生成只负责它擅长的部分：背景、材质、插画、照片、复杂视觉。中文标题、正文、引文、页码和简单几何优先原生，并以同一素材与排版合成预览；用户明确要求模型整页概念稿时标为示意并说明后续重建成本，不默认扩成整套。没有语义关系的山河、长城、红绸、光效不因“党建风”自动加入。
 
-涉及修改、批量素材或跨软件交接，读取 [生产与返稿](references/production-and-revisions.md)。需要可编辑/动画或文件转换，读取 [交接约定](references/handoff.md) 和 [先图后稿](references/image-first-production.md)。这些文件包含素材拆分、主稿冲突、长文冲突和格式降级的处理规则。
+涉及修改、批量素材或跨软件交接，读取 [生产与返稿](references/production-and-revisions.md)。需要可编辑/动画或文件转换，读取 [交接约定](references/handoff.md)。仅涉及先图后稿或从图片重建时再读 [先图后稿](references/image-first-production.md)。这些文件包含素材拆分、主稿冲突、长文冲突和格式降级的处理规则。
 
 ## 验收与结束
 
@@ -159,7 +159,23 @@ python3 <skill-root>/scripts/slide-reference-audit.py compare 视觉母版.png �
 
 字体出现替换、主题继承或跨渲染器差异时，按 [视觉设计执行·字体取证](references/visual-design-execution.md#3-字体先做实际取证) 收集声明、运行环境与实际渲染证据；可运行 `scripts/pptx-font-preflight.py`，库存清单和家族匹配均不能代替字形检查。
 
-结构文案与显式字体检查可用 `python3 <skill-root>/scripts/pptx-content-audit.py 生产稿.pptx --expected-text 源文案.json --output ./qa/content.json`。源文案为 `{"slides":[{"text":"该页准确文字"}]}` 或 `{"slides":["该页准确文字"]}`，标点、空白与段落顺序须一致。字体清单不能证明已安装或实际显示正确，继承字体未解析时记为未知。图像对照检查原始尺寸与比例；同纵横比的分辨率归一化须显式加 `--normalize-resolution`，不拉伸隐藏比例错误。
+### PPTX 逐页核对
+
+在制作前从已批准文案和编辑要求整理预期，不能用待验稿自身反推标准。无文案时省略 `--expected-text`，仅做盘点。局部返稿可从原稿提取未改页基线，改动页按批准内容更新，同时核查关联数字、单位和结论。
+
+```bash
+python3 skills/easy-for-ppt/scripts/pptx-content-audit.py 生产稿.pptx --expected-text 源文案.json --output ./qa/content.json
+```
+
+```json
+{"slides":[{"text":"年度趋势","min_text_shapes":1,"min_embedded_charts":1},{"text":"项目\n金额","min_tables":1},"谢谢"]}
+```
+
+- 每页用字符串或含 text 的对象，按幻灯片顺序逐页对应。按 XML 对象和段落顺序比对，含表格，保留标点空白，不含图表内部文字、图片和备注。首处差异见 first_difference（行列从 1 开始），先确认顺序和空段，再改文案。
+- 仅对有要求的页设非负整数下限。min_text_shapes 统计非空文字形状，min_tables 检查原生表格，min_charts 检查标准图表，min_embedded_charts 要求图表关联内嵌工作簿。数量不能证明指定对象可改，逐一核对目标对象。外链不自动访问，未关联工作簿、外链、无法识别和关系断裂分开报告。
+- 退出码 0 表示所选结构检查无异常，1 表示发现问题，2 表示输入或执行错误。修复后重跑并复看实际渲染。内嵌检查只识别工作簿包目录，不验证 ChartEx、数据值或缓存一致性。要求可改数据时，在副本中核对源表与图表系列，试改一个值，确认图形联动及重开结果。未测项单列。
+
+图像对照检查原始尺寸与比例；同纵横比的分辨率归一化须显式加 `--normalize-resolution`，不拉伸隐藏比例错误。
 
 ## 参考文件
 

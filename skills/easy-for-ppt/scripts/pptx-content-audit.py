@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import io
 import posixpath
 import sys
 import zipfile
@@ -16,6 +17,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 
+C = "{http://schemas.openxmlformats.org/drawingml/2006/chart}"
 P = "{http://schemas.openxmlformats.org/presentationml/2006/main}"
 A = "{http://schemas.openxmlformats.org/drawingml/2006/main}"
 R = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}"
@@ -57,9 +59,52 @@ def relationships_part(source):
     return posixpath.join(posixpath.dirname(source), '_rels', posixpath.basename(source) + '.rels')
 
 
+def related(archive, source, node, kind):
+    rid = node.get(f'{R}id')
+    rels = read_xml(archive, relationships_part(source))
+    matches = [r for r in rels.findall(f'{PR}Relationship') if rid and r.get('Id') == rid]
+    if len(matches) != 1 or not matches[0].get('Type', '').endswith('/' + kind):
+        raise ValueError(f'missing or ambiguous {kind} relationship in {source}')
+    return matches[0]
+
+
+def chart_info(archive, slide, node):
+    info = {'id': node.get(f'{R}id')}
+    try:
+        part = resolve_target(slide, related(archive, slide, node, 'chart'))
+        info['part'] = part
+        root = read_xml(archive, part)
+        if root.tag != C+'chartSpace' or root.find(C+'chart') is None:
+            raise ValueError('invalid chart part')
+        data = root.find(C+'externalData')
+        if data is None:
+            return dict(info, data='no_workbook')
+        rel = related(archive, part, data, 'package')
+        if rel.get('TargetMode') == 'External' and rel.get('Target'):
+            return dict(info, data='external')
+        book = resolve_target(part, rel)
+        info['workbook'] = book
+        with zipfile.ZipFile(io.BytesIO(archive.read(book))) as package:
+            # Only inspect the directory. Never open links or execute macros.
+            if 'xl/workbook.xml' not in package.namelist():
+                return dict(info, data='unrecognized_package')
+        return dict(info, data='embedded')
+    except (KeyError, ValueError, ET.ParseError, zipfile.BadZipFile, RuntimeError) as exc:
+        return dict(info, data='broken', error=str(exc))
+
+
+def first_difference(expected, actual):
+    offset = next((i for i, (a, b) in enumerate(zip(expected, actual)) if a != b),
+                  min(len(expected), len(actual)))
+    return {'offset': offset, 'line': expected.count('\n', 0, offset) + 1,
+            'column': offset - expected.rfind('\n', 0, offset),
+            'expected_next': expected[offset:offset+24], 'actual_next': actual[offset:offset+24]}
+
+
 def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
     issues, slides = [], []
     allowed = set(allowed_fonts or [])
+    requirements = {}
     expected_slides = None
     if expected is not None:
         if not isinstance(expected, dict) or not isinstance(expected.get('slides'), list):
@@ -69,6 +114,12 @@ def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
             text = item.get('text') if isinstance(item, dict) else item
             if not isinstance(text, str):
                 raise ValueError('each expected slide must be a string or an object with a text string')
+            if isinstance(item, dict):
+                for key in ('min_charts', 'min_embedded_charts', 'min_tables', 'min_text_shapes'):
+                    if key in item:
+                        if type(item[key]) is not int or item[key] < 0:
+                            raise ValueError(f'{key} must be a nonnegative integer')
+                        requirements.setdefault(len(expected_slides)+1, {})[key] = item[key]
             expected_slides.append(text)
     if min_font_size is not None and min_font_size <= 0:
         raise ValueError('minimum font size must be positive')
@@ -86,7 +137,7 @@ def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
             raise ValueError('officeDocument target must have a presentation XML root')
         relationships = read_xml(archive, relationships_part(presentation_part))
         targets = {rel.get('Id'): rel for rel in relationships.findall(f'{PR}Relationship')}
-        ordered = presentation.findall(f'.//{P}sldId')
+        ordered = presentation.findall(f'{P}sldIdLst/{P}sldId')
         if expected_slides is not None and len(expected_slides) != len(ordered):
             issues.append({'check': 'source_slide_count', 'expected': len(expected_slides), 'actual': len(ordered)})
         for number, item in enumerate(ordered, 1):
@@ -105,6 +156,18 @@ def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
                 'graphic_frames': len(list(root.iter(f'{P}graphicFrame'))),
                 'tables': len(list(root.iter(f'{A}tbl'))),
             }
+            charts = [chart_info(archive, part, node) for node in root.iter(C+'chart')]
+            native['charts'] = sum('part' in c and c['data'] != 'broken' for c in charts)
+            native['embedded_charts'] = sum(c['data'] == 'embedded' for c in charts)
+            native['nonempty_text_shapes'] = sum(
+                any((t.text or '').strip() for t in sp.iter(A+'t')) for sp in root.iter(P+'sp'))
+            for chart in charts:
+                if chart['data'] == 'broken':
+                    issues.append({'slide': number, 'check': 'chart_relationship', 'chart': chart})
+            for check, minimum in requirements.get(number, {}).items():
+                actual = native['nonempty_text_shapes' if check == 'min_text_shapes' else check[4:]]
+                if actual < minimum:
+                    issues.append({'slide': number, 'check': check, 'minimum': minimum, 'actual': actual})
             declarations = []
             for properties in root.iter():
                 if properties.tag not in {f'{A}rPr', f'{A}defRPr', f'{A}endParaRPr'}:
@@ -125,7 +188,7 @@ def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
                     explicit_size_runs += props.get('sz') is not None
                     explicit_font_runs += any(node.get('typeface') and not node.get('typeface').startswith('+') for node in props if node.tag in {f'{A}latin', f'{A}ea', f'{A}cs'})
             coverage = 'not_applicable' if not text_runs else 'complete_explicit_runs' if explicit_size_runs == explicit_font_runs == len(text_runs) else 'partial' if explicit_size_runs or explicit_font_runs else 'unresolved'
-            result = {'slide': number, 'part': part, 'text': text, 'native_objects': native,
+            result = {'slide': number, 'part': part, 'text': text, 'native_objects': native, 'charts': charts,
                       'explicit_font_declarations': declarations,
                       'runs_without_explicit_size': len(text_runs) - explicit_size_runs,
                       'font_coverage': {'status': coverage, 'text_runs': len(text_runs), 'runs_with_explicit_size': explicit_size_runs, 'runs_with_explicit_font_name': explicit_font_runs}}
@@ -133,14 +196,17 @@ def audit(deck: Path, expected=None, min_font_size=None, allowed_fonts=None):
                 expected_text = expected_slides[number - 1] if number <= len(expected_slides) else None
                 result['source_text_match'] = text == expected_text
                 result['expected_text'] = expected_text
+                if not result['source_text_match'] and expected_text is not None:
+                    result['first_difference'] = first_difference(expected_text, text)
                 if not result['source_text_match']:
                     issues.append({'slide': number, 'check': 'source_text', 'message': 'extracted text differs from the exact source'})
             slides.append(result)
     return {'deck': str(deck), 'ok': not issues, 'slides': slides, 'issues': issues,
-            'ok_scope': 'no issues found in requested exact text and explicit slide declarations; unresolved inherited fonts are not a typography pass',
+            'ok_scope': 'no issues found in requested text, object minima, standard chart relationships and explicit slide declarations; unresolved inherited fonts are not a typography pass',
             'font_check_scope': 'explicit_slide_declarations_only',
             'parameters': {'min_font_size': min_font_size, 'allowed_fonts': sorted(allowed)},
             'limitations': [
+                'Standard DrawingML charts only. Embedded means a linked ZIP containing xl/workbook.xml. Workbook contents, chart cache agreement, ChartEx and external targets are not verified.',
                 'Only explicit slide XML font declarations are checked; inherited layout/master/theme fonts and sizes are unresolved.',
                 'Native object counts describe OOXML structure, not a guarantee of practical editability; pictures can contain flattened text.',
                 'Installed fonts, actual rendering, overflow, occlusion, reading order and visual fidelity are not verified.',

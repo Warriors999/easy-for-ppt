@@ -6,7 +6,13 @@
 
 Easy for PPT 原名 `ppt-design-collaboration`，由 Warriors 的演示制作需求驱动，通过 AI 辅助编写和迭代。此次保留完整主技能、参考文档、检查脚本、场景评测输入，以及三个配套定制技能。这是讨论中的 PPT Master 融合之前的独立版本，未将 Master 的代码或资源混入。
 
-## 本次优化（1.1）
+## v1.2.0 · 2026-12-17
+
+[逐页验收](skills/easy-for-ppt/SKILL.md#pptx-逐页核对)支持核对非空文本框、原生表格和图表数量，区分内嵌工作簿、外链和断链，并定位每页首处文字差异的行列。数据值和编辑器中的实际联动仍需另验。
+
+安装 Pillow 和 python-pptx 后运行 `python3 -m unittest discover -s skills/easy-for-ppt/scripts` 可执行全部 12 项测试。缺少 python-pptx 时会跳过 4 项集成测试。
+
+## 历史更新（1.1）
 
 保留完整内容策划与交付流程，补入[视觉执行方法](skills/easy-for-ppt/references/visual-design-execution.md)、参数化原生组件与字体取证工具。详见[变更与验证记录](docs/UPGRADE-20261105.md)。旧十页展示继续保留；新增[三页原生验证样例](examples/visual-execution/visual-execution.pptx) / [PDF](examples/visual-execution/visual-execution.pdf) / [预览](examples/visual-execution/preview.png)。此样例不是完整比赛，也不证明普遍优于 PPT Master。
 

@@ -6,6 +6,12 @@
 
 Easy for PPT helps an AI assistant plan, design, produce, revise and inspect presentations. It preserves the complete custom workflow previously named `ppt-design-collaboration`, with its reference documents, audit scripts and evaluation scenarios. Three custom companion skills are also included. This is the independent workflow snapshot taken before the proposed PPT Master integration.
 
+## v1.2.0 · 2026-12-17
+
+The [PPTX audit](skills/easy-for-ppt/SKILL.md#pptx-逐页核对) now checks per-slide counts of nonempty text shapes, tables and charts. It distinguishes embedded workbooks from external links and locates the first text mismatch by line and column. Workbook values and editor behavior still need separate checks.
+
+For all 12 tests, install Pillow and python-pptx, then run `python3 -m unittest discover -s skills/easy-for-ppt/scripts`. Without python-pptx, four integration tests are skipped.
+
 ## Version 1.1 update
 
 The complete planning and delivery workflow is preserved. Additions include an [execution guide](skills/easy-for-ppt/references/visual-design-execution.md), parameterized native helpers and a font-evidence tool. See the [change and validation record](docs/UPGRADE-20261105.md). The original ten-slide showcases remain intact; a [three-page native exercise](examples/visual-execution/visual-execution.pptx), [PDF](examples/visual-execution/visual-execution.pdf) and [preview](examples/visual-execution/preview.png) exercise the new resources. This is not a full comparative benchmark or proof of superiority over PPT Master.
