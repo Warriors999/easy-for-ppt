@@ -17,7 +17,7 @@ python3 skills/easy-for-ppt/scripts/design_lab.py --expected expected.json --out
 python3 skills/easy-for-ppt/scripts/ballot.py review
 ```
 
-示例额外需要 Node.js 和 npm ci。运行以下命令复现展示稿第 4 页的三稿比较。macOS 示例仅在没有显式 FONTCONFIG_FILE 时为子进程准备本地字体配置。
+示例额外需要 Node.js 和 npm ci。运行以下命令复现展示稿第 4 页的三稿比较。macOS 渲染脚本仅在没有显式 FONTCONFIG_FILE 时为子进程准备本地字体配置。
 
 ```sh
 python3 examples/design-lab/run.py .local/demo

@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Blind comparison for 2-5 trusted single-slide PPTX files. Share only the PNGs."""
 import argparse
+import os
+import sys
+from xml.sax.saxutils import escape
 import hashlib
 import json
 import random
@@ -39,11 +42,22 @@ def validate(decks, expected):
         raise ValueError('slide dimensions must match')
 
 
+def render_env(folder):
+    env = os.environ.copy()
+    if sys.platform == 'darwin' and not env.get('FONTCONFIG_FILE'):
+        config = folder / 'fonts.conf'
+        config.write_text('<fontconfig><dir>/System/Library/Fonts</dir>'
+                          '<dir>/Library/Fonts</dir><cachedir>' +
+                          escape(str(folder / 'fontcache')) + '</cachedir></fontconfig>')
+        env['FONTCONFIG_FILE'] = str(config)
+    return env
+
+
 def render(deck, folder):
     folder.mkdir()
     subprocess.run(['soffice', '-env:UserInstallation=' + (folder / 'profile').as_uri(),
                     '--headless', '--convert-to', 'pdf', '--outdir', folder, deck],
-                   check=True, timeout=120, stdout=subprocess.DEVNULL)
+                   env=render_env(folder.parent), check=True, timeout=120, stdout=subprocess.DEVNULL)
     pdf = folder / (deck.stem + '.pdf')
     if not pdf.is_file():
         raise ValueError(f'LibreOffice failed to export {deck}')
