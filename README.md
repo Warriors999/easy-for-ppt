@@ -1,5 +1,17 @@
 # Easy for PPT v2.0.0-alpha.3
 
+## Night Walk on the same slide · v2.0.0-alpha.2 → v2.0.0-alpha.3
+
+Follow the same three viewpoints across slide 2. The original columns become captions below a street scene, stops on a route or notes around a sketched intersection.
+
+| alpha.2 · Three columns | alpha.3 · Street photography |
+| --- | --- |
+| ![Three columns](examples/design-lab/night-walk/alpha2-2.png) | ![Street photography](examples/design-lab/night-walk/film-2.png) |
+| **alpha.3 · Route diagram** | **alpha.3 · Field sketch** |
+| ![Route diagram](examples/design-lab/night-walk/route-2.png) | ![Field sketch](examples/design-lab/night-walk/ink-2.png) |
+
+[See all nine new slides, compare in grayscale and download four PPTX and PDF decks](examples/design-lab/night-walk)
+
 Compose pictures, paths and editable text per page. Reject cosmetic-only variants using native text geometry.
 
 [Local preference learning and editable deck generation](skills/easy-for-ppt/references/autonomous.md) · [Sample input](examples/design-lab/night.json)

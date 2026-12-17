@@ -1,5 +1,17 @@
 # Easy for PPT v2.0.0-alpha.3
 
+## 《夜行笔记》同页对比 · v2.0.0-alpha.2 → v2.0.0-alpha.3
+
+同一句“同一个路口，换三个位置看”，从三栏文字变成街景照片下的说明、路线图旁的观察点和手绘路口两侧的注释。
+
+| alpha.2 · 三栏对照 | alpha.3 · 街头摄影 |
+| --- | --- |
+| ![三栏对照](examples/design-lab/night-walk/alpha2-2.png) | ![街头摄影](examples/design-lab/night-walk/film-2.png) |
+| **alpha.3 · 路线示意** | **alpha.3 · 手绘笔记** |
+| ![路线示意](examples/design-lab/night-walk/route-2.png) | ![手绘笔记](examples/design-lab/night-walk/ink-2.png) |
+
+[查看九页实稿、灰度对照，下载四套可编辑 PPTX 和 PDF](examples/design-lab/night-walk)
+
 同文案多方案设计支持按页编排图片、路径和原生文字，逐页拦截只换背景的候选。
 
 [个人审美学习与多页自动试排](skills/easy-for-ppt/references/autonomous.md) · [示例输入](examples/design-lab/night.json)
