@@ -4,6 +4,20 @@
 
 [English](README.md) · [完整工作流](docs/WORKFLOW.zh-CN.md) · [安装说明](docs/INSTALL.md) · [关键词索引](docs/KEYWORDS.md) · [原始文件清单](docs/source-manifest.json)
 
+## 《夜行笔记》同页对比 · v2.0.0-alpha.2 → v2.0.0-alpha.3
+
+同一句“同一个路口，换三个位置看”，从三栏文字变成街景照片下的说明、路线图旁的观察点和手绘路口两侧的注释。
+
+| alpha.2 · 三栏对照 | alpha.3 · 街头摄影 |
+| --- | --- |
+| ![三栏对照](examples/design-lab/night-walk/alpha2-2.png) | ![街头摄影](examples/design-lab/night-walk/film-2.png) |
+| **alpha.3 · 路线示意** | **alpha.3 · 手绘笔记** |
+| ![路线示意](examples/design-lab/night-walk/route-2.png) | ![手绘笔记](examples/design-lab/night-walk/ink-2.png) |
+
+[查看九页实稿、灰度对照，下载四套可编辑 PPTX 和 PDF](https://github.com/Warriors999/easy-for-ppt/tree/v2.0.0-alpha.3/examples/design-lab/night-walk)
+
+预览版，当前稳定版仍为 v1.2.0。
+
 Easy for PPT 原名 `ppt-design-collaboration`，由 Warriors 的演示制作需求驱动，通过 AI 辅助编写和迭代。此次保留完整主技能、参考文档、检查脚本、场景评测输入，以及三个配套定制技能。这是讨论中的 PPT Master 融合之前的独立版本，未将 Master 的代码或资源混入。
 
 ## v1.2.0 · 2026-12-17

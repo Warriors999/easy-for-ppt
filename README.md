@@ -4,6 +4,20 @@
 
 [中文说明](README.zh-CN.md) · [Complete workflow](docs/WORKFLOW.en.md) · [Install](docs/INSTALL.md) · [Keyword index](docs/KEYWORDS.md) · [Source inventory](docs/source-manifest.json)
 
+## Night Walk on the same slide · v2.0.0-alpha.2 → v2.0.0-alpha.3
+
+Follow the same three viewpoints across slide 2. The original columns become captions below a street scene, stops on a route or notes around a sketched intersection.
+
+| alpha.2 · Three columns | alpha.3 · Street photography |
+| --- | --- |
+| ![Three columns](examples/design-lab/night-walk/alpha2-2.png) | ![Street photography](examples/design-lab/night-walk/film-2.png) |
+| **alpha.3 · Route diagram** | **alpha.3 · Field sketch** |
+| ![Route diagram](examples/design-lab/night-walk/route-2.png) | ![Field sketch](examples/design-lab/night-walk/ink-2.png) |
+
+[See all nine new slides, compare in grayscale and download four PPTX and PDF decks](https://github.com/Warriors999/easy-for-ppt/tree/v2.0.0-alpha.3/examples/design-lab/night-walk)
+
+Preview only. The stable version remains v1.2.0.
+
 Easy for PPT helps an AI assistant plan, design, produce, revise and inspect presentations. It preserves the complete custom workflow previously named `ppt-design-collaboration`, with its reference documents, audit scripts and evaluation scenarios. Three custom companion skills are also included. This is the independent workflow snapshot taken before the proposed PPT Master integration.
 
 ## v1.2.0 · 2026-12-17
