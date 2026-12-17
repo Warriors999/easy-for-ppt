@@ -1,4 +1,6 @@
-# Easy for PPT
+# Easy for PPT v2.0.0-alpha.1
+
+Local experiment · [Compare editable layouts with fixed copy](skills/easy-for-ppt/references/design-lab.md). Stable baseline: v1.2.0.
 
 **A content-first AI presentation workflow: from a clear brief to visual design and editable, verifiable PowerPoint delivery.**
 

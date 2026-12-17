@@ -1,4 +1,6 @@
-# Easy for PPT
+# Easy for PPT v2.0.0-alpha.1
+
+本地实验版 · [同文案试排、真实渲染与匿名评审](skills/easy-for-ppt/references/design-lab.md)。稳定版为 v1.2.0。
 
 **从内容策划、视觉设计到可编辑交付与真实文件验收的 AI PPT 工作流。**
 
